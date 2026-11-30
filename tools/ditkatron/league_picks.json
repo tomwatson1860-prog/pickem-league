@@ -3582,6 +3582,486 @@
 "game": 5,
 "player": "Tommy & Haley",
 "pick": "Broncos"
+},
+{
+"week": 12,
+"game": 6,
+"player": "Brady",
+"pick": "Bengals"
+},
+{
+"week": 12,
+"game": 6,
+"player": "Dad",
+"pick": "Bengals"
+},
+{
+"week": 12,
+"game": 6,
+"player": "Jen",
+"pick": "Bengals"
+},
+{
+"week": 12,
+"game": 6,
+"player": "Jenna",
+"pick": "Bengals"
+},
+{
+"week": 12,
+"game": 6,
+"player": "Leet",
+"pick": "Bengals"
+},
+{
+"week": 12,
+"game": 6,
+"player": "Michael & Katie",
+"pick": "Bengals"
+},
+{
+"week": 12,
+"game": 6,
+"player": "Ryan",
+"pick": "Bengals"
+},
+{
+"week": 12,
+"game": 6,
+"player": "Tommy & Haley",
+"pick": "Bengals"
+},
+{
+"week": 12,
+"game": 7,
+"player": "Brady",
+"pick": "Raiders"
+},
+{
+"week": 12,
+"game": 7,
+"player": "Dad",
+"pick": "Browns"
+},
+{
+"week": 12,
+"game": 7,
+"player": "Jen",
+"pick": "Browns"
+},
+{
+"week": 12,
+"game": 7,
+"player": "Jenna",
+"pick": "Browns"
+},
+{
+"week": 12,
+"game": 7,
+"player": "Leet",
+"pick": "Browns"
+},
+{
+"week": 12,
+"game": 7,
+"player": "Michael & Katie",
+"pick": "Browns"
+},
+{
+"week": 12,
+"game": 7,
+"player": "Ryan",
+"pick": "Browns"
+},
+{
+"week": 12,
+"game": 7,
+"player": "Tommy & Haley",
+"pick": "Raiders"
+},
+{
+"week": 12,
+"game": 8,
+"player": "Brady",
+"pick": "Ravens"
+},
+{
+"week": 12,
+"game": 8,
+"player": "Dad",
+"pick": "Texans"
+},
+{
+"week": 12,
+"game": 8,
+"player": "Jen",
+"pick": "Texans"
+},
+{
+"week": 12,
+"game": 8,
+"player": "Jenna",
+"pick": "Texans"
+},
+{
+"week": 12,
+"game": 8,
+"player": "Leet",
+"pick": "Texans"
+},
+{
+"week": 12,
+"game": 8,
+"player": "Michael & Katie",
+"pick": "Texans"
+},
+{
+"week": 12,
+"game": 8,
+"player": "Ryan",
+"pick": "Texans"
+},
+{
+"week": 12,
+"game": 8,
+"player": "Tommy & Haley",
+"pick": "Texans"
+},
+{
+"week": 12,
+"game": 9,
+"player": "Brady",
+"pick": "Giants"
+},
+{
+"week": 12,
+"game": 9,
+"player": "Dad",
+"pick": "Giants"
+},
+{
+"week": 12,
+"game": 9,
+"player": "Jen",
+"pick": "Giants"
+},
+{
+"week": 12,
+"game": 9,
+"player": "Jenna",
+"pick": "Giants"
+},
+{
+"week": 12,
+"game": 9,
+"player": "Leet",
+"pick": "Giants"
+},
+{
+"week": 12,
+"game": 9,
+"player": "Michael & Katie",
+"pick": "Giants"
+},
+{
+"week": 12,
+"game": 9,
+"player": "Ryan",
+"pick": "Giants"
+},
+{
+"week": 12,
+"game": 9,
+"player": "Tommy & Haley",
+"pick": "Giants"
+},
+{
+"week": 12,
+"game": 10,
+"player": "Brady",
+"pick": "Jets"
+},
+{
+"week": 12,
+"game": 10,
+"player": "Dad",
+"pick": "Jets"
+},
+{
+"week": 12,
+"game": 10,
+"player": "Jen",
+"pick": "Jets"
+},
+{
+"week": 12,
+"game": 10,
+"player": "Jenna",
+"pick": "Jets"
+},
+{
+"week": 12,
+"game": 10,
+"player": "Leet",
+"pick": "Dolphins"
+},
+{
+"week": 12,
+"game": 10,
+"player": "Michael & Katie",
+"pick": "Jets"
+},
+{
+"week": 12,
+"game": 10,
+"player": "Ryan",
+"pick": "Jets"
+},
+{
+"week": 12,
+"game": 10,
+"player": "Tommy & Haley",
+"pick": "Dolphins"
+},
+{
+"week": 12,
+"game": 11,
+"player": "Brady",
+"pick": "Vikings"
+},
+{
+"week": 12,
+"game": 11,
+"player": "Dad",
+"pick": "Vikings"
+},
+{
+"week": 12,
+"game": 11,
+"player": "Jen",
+"pick": "Vikings"
+},
+{
+"week": 12,
+"game": 11,
+"player": "Jenna",
+"pick": "Vikings"
+},
+{
+"week": 12,
+"game": 11,
+"player": "Leet",
+"pick": "Vikings"
+},
+{
+"week": 12,
+"game": 11,
+"player": "Michael & Katie",
+"pick": "Vikings"
+},
+{
+"week": 12,
+"game": 11,
+"player": "Ryan",
+"pick": "Vikings"
+},
+{
+"week": 12,
+"game": 11,
+"player": "Tommy & Haley",
+"pick": "Vikings"
+},
+{
+"week": 12,
+"game": 12,
+"player": "Brady",
+"pick": "Jaguars"
+},
+{
+"week": 12,
+"game": 12,
+"player": "Dad",
+"pick": "Jaguars"
+},
+{
+"week": 12,
+"game": 12,
+"player": "Jen",
+"pick": "Jaguars"
+},
+{
+"week": 12,
+"game": 12,
+"player": "Jenna",
+"pick": "Jaguars"
+},
+{
+"week": 12,
+"game": 12,
+"player": "Leet",
+"pick": "Jaguars"
+},
+{
+"week": 12,
+"game": 12,
+"player": "Michael & Katie",
+"pick": "Jaguars"
+},
+{
+"week": 12,
+"game": 12,
+"player": "Ryan",
+"pick": "Jaguars"
+},
+{
+"week": 12,
+"game": 12,
+"player": "Tommy & Haley",
+"pick": "Jaguars"
+},
+{
+"week": 12,
+"game": 13,
+"player": "Brady",
+"pick": "Commanders"
+},
+{
+"week": 12,
+"game": 13,
+"player": "Dad",
+"pick": "Commanders"
+},
+{
+"week": 12,
+"game": 13,
+"player": "Jen",
+"pick": "Commanders"
+},
+{
+"week": 12,
+"game": 13,
+"player": "Jenna",
+"pick": "Commanders"
+},
+{
+"week": 12,
+"game": 13,
+"player": "Leet",
+"pick": "Commanders"
+},
+{
+"week": 12,
+"game": 13,
+"player": "Michael & Katie",
+"pick": "Commanders"
+},
+{
+"week": 12,
+"game": 13,
+"player": "Ryan",
+"pick": "Commanders"
+},
+{
+"week": 12,
+"game": 13,
+"player": "Tommy & Haley",
+"pick": "Commanders"
+},
+{
+"week": 12,
+"game": 14,
+"player": "Brady",
+"pick": "49ers"
+},
+{
+"week": 12,
+"game": 14,
+"player": "Dad",
+"pick": "Seahawks"
+},
+{
+"week": 12,
+"game": 14,
+"player": "Jen",
+"pick": "Seahawks"
+},
+{
+"week": 12,
+"game": 14,
+"player": "Jenna",
+"pick": "49ers"
+},
+{
+"week": 12,
+"game": 14,
+"player": "Leet",
+"pick": "49ers"
+},
+{
+"week": 12,
+"game": 14,
+"player": "Michael & Katie",
+"pick": "49ers"
+},
+{
+"week": 12,
+"game": 14,
+"player": "Ryan",
+"pick": "Seahawks"
+},
+{
+"week": 12,
+"game": 14,
+"player": "Tommy & Haley",
+"pick": "49ers"
+},
+{
+"week": 12,
+"game": 15,
+"player": "Brady",
+"pick": "Patriots"
+},
+{
+"week": 12,
+"game": 15,
+"player": "Dad",
+"pick": "Patriots"
+},
+{
+"week": 12,
+"game": 15,
+"player": "Jen",
+"pick": "Patriots"
+},
+{
+"week": 12,
+"game": 15,
+"player": "Jenna",
+"pick": "Chargers"
+},
+{
+"week": 12,
+"game": 15,
+"player": "Leet",
+"pick": "Patriots"
+},
+{
+"week": 12,
+"game": 15,
+"player": "Michael & Katie",
+"pick": "Chargers"
+},
+{
+"week": 12,
+"game": 15,
+"player": "Ryan",
+"pick": "Patriots"
+},
+{
+"week": 12,
+"game": 15,
+"player": "Tommy & Haley",
+"pick": "Patriots"
 }
 ]
 }
