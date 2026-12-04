@@ -4110,6 +4110,54 @@
 "game": 16,
 "player": "Tommy & Haley",
 "pick": "Buccaneers"
+},
+{
+"week": 13,
+"game": 1,
+"player": "Brady",
+"pick": "Rams"
+},
+{
+"week": 13,
+"game": 1,
+"player": "Dad",
+"pick": "Chiefs"
+},
+{
+"week": 13,
+"game": 1,
+"player": "Jen",
+"pick": "Rams"
+},
+{
+"week": 13,
+"game": 1,
+"player": "Jenna",
+"pick": "Rams"
+},
+{
+"week": 13,
+"game": 1,
+"player": "Leet",
+"pick": "Chiefs"
+},
+{
+"week": 13,
+"game": 1,
+"player": "Michael & Katie",
+"pick": "Rams"
+},
+{
+"week": 13,
+"game": 1,
+"player": "Ryan",
+"pick": "Rams"
+},
+{
+"week": 13,
+"game": 1,
+"player": "Tommy & Haley",
+"pick": "Chiefs"
 }
 ]
 }
