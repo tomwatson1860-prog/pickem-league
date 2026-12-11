@@ -4782,6 +4782,54 @@
 "game": 14,
 "player": "Tommy & Haley",
 "pick": "Seahawks"
+},
+{
+"week": 14,
+"game": 1,
+"player": "Brady",
+"pick": "Vikings"
+},
+{
+"week": 14,
+"game": 1,
+"player": "Dad",
+"pick": "Vikings"
+},
+{
+"week": 14,
+"game": 1,
+"player": "Jen",
+"pick": "Vikings"
+},
+{
+"week": 14,
+"game": 1,
+"player": "Jenna",
+"pick": "Vikings"
+},
+{
+"week": 14,
+"game": 1,
+"player": "Leet",
+"pick": "Vikings"
+},
+{
+"week": 14,
+"game": 1,
+"player": "Michael & Katie",
+"pick": "Patriots"
+},
+{
+"week": 14,
+"game": 1,
+"player": "Ryan",
+"pick": "Vikings"
+},
+{
+"week": 14,
+"game": 1,
+"player": "Tommy & Haley",
+"pick": "Patriots"
 }
 ]
 }
