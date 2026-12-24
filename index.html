@@ -1099,7 +1099,7 @@ html.christmas .dkx-say span + span { animation-name: dkx-say2; }
 @keyframes dkx-say2 { 0%, 38% { opacity: 0; } 41%, 76% { opacity: 1; } 80%, 100% { opacity: 0; } }
 @media (max-width: 640px) { html.christmas .dkx-rise { right: 4px; height: min(40vh, 310px); } html.christmas .dkx-say { right: 50%; top: -24%; font-size: 1.1rem; } }
 /* 2b. his sleigh flies across the top of the screen, left to right */
-.xmv-sleigh, .xme { display: none; }
+.xmv-sleigh, .xme, .xmv-card { display: none; }
 html.christmas .xmv-sleigh { display: block; position: absolute; left: 0; top: var(--top, 9vh); width: min(52vw, 560px); transform: translateX(-110%); animation: xmv-fly 10.5s linear forwards;
   filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .35)) drop-shadow(0 0 12px rgba(191, 227, 255, .25)); }
 html.christmas .xmv-sleigh .bob { position: relative; animation: xm-bob 1.4s ease-in-out infinite alternate; }
@@ -1124,6 +1124,12 @@ html.christmas .xme-say { position: absolute; bottom: 96%; left: 18%; margin: 0;
 @keyframes xme-bob { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-5%) rotate(2deg); } }
 @keyframes xme-say { 0%, 32% { opacity: 0; } 35%, 62% { opacity: 1; } 65%, 100% { opacity: 0; } }
 @media (max-width: 640px) { html.christmas .xme { --stop: 28vw; height: 170px; bottom: 80px; } }
+/* 2d. St. Ditkatron's snowy postcard rises at the bottom left and waves */
+html.christmas .xmv-card { display: block; position: absolute; left: max(2vw, 8px); bottom: 10px; width: min(230px, 44vw); transform: translateY(115%) rotate(-2deg); animation: dkx-card 9.5s cubic-bezier(.45, 0, .3, 1) forwards; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .35)) drop-shadow(0 0 12px rgba(191, 227, 255, .25)); }
+html.christmas .xmv-card img { display: block; width: 100%; height: auto; border-radius: 12px; border: 2px solid var(--xm-gold); }
+html.christmas .xmv-card .xmv-cap { margin: 5px 0 0; text-align: center; font-family: var(--dkx-hand); font-weight: 700; font-size: clamp(.95rem, 2vh, 1.2rem); color: #7e0b13; background: #fbf7f2; border: 2px solid var(--xm-red); border-radius: 12px; padding: 1px 10px; box-shadow: 0 6px 16px rgba(0, 0, 0, .35); }
+@keyframes dkx-card { 0% { transform: translateY(115%) rotate(-2deg); } 17% { transform: translateY(0) rotate(-2deg); } 80% { transform: translateY(0) rotate(-2deg); } 100% { transform: translateY(115%) rotate(-2deg); } }
+@media (max-width: 640px) { html.christmas .xmv-card { width: 42vw; left: 6px; bottom: 84px; } }
 </style>
 </head>
 <body>
@@ -4274,7 +4280,7 @@ window.SpookyMusic = (() => {
   window.tgHarvest = { geese, turkey, football, gust, mayflower, pilgrims, start: startAll, stop: stopAll };
 })();
 </script>
-<script>window.__DKX = {"halloween": {"bust": "img/ditkatron_bust.webp", "full": "img/ditkatron_full.webp", "face": "img/ditkatron_face.webp"}, "thanksgiving": {"bust": "img/ditkatron_tg_bust.webp", "full": "img/ditkatron_tg_full.webp", "hat": "img/ditkatron_tg_hat.webp", "face": "img/ditkatron_tg_face.webp"}, "christmas": {"bust": "img/st_ditkatron_poster.webp", "full": "img/st_ditkatron_full.webp", "sleigh": "img/xm_sleigh_st.webp", "elfStand": "img/xm_elf_stand.svg", "elfRun": "img/xm_elf_run.svg"}};</script>
+<script>window.__DKX = {"halloween": {"bust": "img/ditkatron_bust.webp", "full": "img/ditkatron_full.webp", "face": "img/ditkatron_face.webp"}, "thanksgiving": {"bust": "img/ditkatron_tg_bust.webp", "full": "img/ditkatron_tg_full.webp", "hat": "img/ditkatron_tg_hat.webp", "face": "img/ditkatron_tg_face.webp"}, "christmas": {"bust": "img/st_ditkatron_poster.webp", "full": "img/st_ditkatron_full.webp", "sleigh": "img/xm_sleigh_st.webp", "elfStand": "img/xm_elf_stand.svg", "elfRun": "img/xm_elf_run.svg", "wave": "img/xm_santa_wave.jpg"}};</script>
 <script>// Ditkatron 9000 artwork for the seasonal themes. Halloween: portrait on the Ditkatron Thoughts card, his
 // face on the standings, and now and then he rises in the dark and the lightning lights him up.
 // Thanksgiving: the same, in a Pilgrim buckle hat; when he rises he tips the hat. window.dkx.rise() on demand.
@@ -4543,7 +4549,7 @@ window.SpookyMusic = (() => {
 
   // 2. visitors
   const sky = document.querySelector('.xm-sky');
-  const busy = () => !sky || sky.querySelector('.dkx-rise, .xme, .xmv-sleigh, .xm-snowman');
+  const busy = () => !sky || sky.querySelector('.dkx-rise, .xme, .xmv-sleigh, .xm-snowman, .xmv-card');
   const bubbles = (lines) => { const say = el('p', 'dkx-say'); lines.forEach((t) => say.append(el('span', '', t))); return say; };
   const VISIT = {
     santa() {
@@ -4569,8 +4575,15 @@ window.SpookyMusic = (() => {
       if (music() && music().bells) { music().bells(0.2, 1.2); music().bells(6.2, 1.2); }
       setTimeout(() => n.remove(), 9300);
     },
+    santawave() {
+      const n = el('div', 'xmv-card');
+      n.append(img(IMG.wave), el('p', 'xmv-cap', 'Ho ho ho! — St. Ditkatron'));
+      sky.append(n);
+      if (music() && music().hoho) music().hoho(2.2);
+      setTimeout(() => n.remove(), 9800);
+    },
   };
-  const LIST = ['santa', 'sleigh', 'elf'];
+  const LIST = ['santa', 'sleigh', 'elf', 'santawave'];
   let bag = [], last = null;
   const next = () => {
     if (!bag.length) { bag = LIST.slice().sort(() => Math.random() - 0.5); if (bag.length > 1 && bag[bag.length - 1] === last) bag.unshift(bag.pop()); }

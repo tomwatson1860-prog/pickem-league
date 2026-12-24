@@ -63,14 +63,16 @@ is called **St. Ditkatron** while the theme is on.
 - **Snow:** six-armed snowflakes drawn once in the browser and dropped as small images; now and then a gust.
 - **Visitors:** the `Christmas extras` script (a shooting star, a tiny sleigh, a waving snowman, the
   "Naughty or Nice Picks" sign, the Chicago North Pole street at the bottom; test by hand with `window.xmSky`) and the
-  `Ditkatron 9000 in the Christmas theme` script (St. Ditkatron rising, his sleigh, the elf; `window.dkx.rise('santa' | 'sleigh' | 'elf')`).
+  `Ditkatron 9000 in the Christmas theme` script (St. Ditkatron rising, his sleigh, the elf, and his snowy
+  postcard at the bottom left; `window.dkx.rise('santa' | 'sleigh' | 'elf' | 'santawave')`).
   The two take turns so nothing overlaps.
 - **St. Ditkatron:** the same script renames him on the Ditkatron Thoughts tab, the card's title and kicker
   ("St. Ditkatron 9000 · The Midway Pickinator") and in the daily take as it is shown; the take itself in
   `index.html` is not changed, so the daily task needs nothing new.
 - **Artwork:** `img/st_ditkatron_poster.webp` (the St. Ditkatron poster down to its title, on the Thoughts card),
   `img/st_ditkatron_full.webp` (him cut out of the poster, for when he rises), `img/xm_sleigh_st.webp` (him in the
-  sleigh), `img/xm_elf_stand.svg`, `img/xm_elf_run.svg`, listed under `christmas` in `window.__DKX`.
+  sleigh), `img/xm_santa_wave.jpg` (his snowy postcard, full-bleed with sky, framed by CSS as the bottom-left
+  visitor), `img/xm_elf_stand.svg`, `img/xm_elf_run.svg`, listed under `christmas` in `window.__DKX`.
 - **Font:** Mountains of Christmas (SIL Open Font License) is served from `fonts/` with its licence. The
   browser only downloads it while the Christmas theme is on.
 - **Card:** `xm-card` on the Ditkatron Thoughts tab, "Football on Christmas", with the holiday's games.
